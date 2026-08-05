@@ -1,0 +1,15 @@
+# Environment & Secrets
+.env
+*.env
+
+# Datasets
+*.csv
+data/*.csv
+
+# Node & Python dependencies/caches
+node_modules/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
